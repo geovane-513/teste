@@ -1,0 +1,8 @@
+# Dependências externas detectadas no projeto
+# Execute: pip install -r dependencias.txt  (ou instale individualmente: pip install <pacote>)
+
+customtkinter
+bcrypt
+requests
+flask
+flask-cors
